@@ -3,3 +3,6 @@ dist/
 .env
 *.log
 prisma/migrations/
+.env.local
+.env.*.local
+.DS_Store
